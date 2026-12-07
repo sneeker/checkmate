@@ -1,0 +1,3 @@
+(letrec (((even n) (case n 1 (m (odd m))))
+         ((odd n) (case n 0 (m (even m)))))
+  (even 10))

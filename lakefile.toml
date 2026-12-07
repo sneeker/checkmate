@@ -1,0 +1,14 @@
+name = "checkmate"
+version = "0.1.0"
+defaultTargets = ["Checkmate", "checkmate", "fuzz"]
+
+[[lean_lib]]
+name = "Checkmate"
+
+[[lean_exe]]
+name = "checkmate"
+root = "Main"
+
+[[lean_exe]]
+name = "fuzz"
+root = "Fuzz"

@@ -1,0 +1,5 @@
+(fun (sum n acc)
+  (case n
+    acc
+    (m (let a (+ acc n) (sum m a))))
+  (sum 10 0))

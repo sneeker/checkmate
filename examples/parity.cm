@@ -1,0 +1,5 @@
+(fun (par n)
+  (case n
+    0
+    (m (case m 1 (k (par k)))))
+  (par 7))

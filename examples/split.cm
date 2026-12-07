@@ -1,0 +1,3 @@
+(letrec (((loop n) (case n 0 (m (loop m))))
+         ((twice x) (let y (loop x) (let z (+ y y) z))))
+  (twice 5))

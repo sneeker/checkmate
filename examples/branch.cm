@@ -1,0 +1,5 @@
+(let x 3
+  (fun (k y) (let z (+ y y) z)
+    (case x
+      (k 1)
+      (p (k p)))))
